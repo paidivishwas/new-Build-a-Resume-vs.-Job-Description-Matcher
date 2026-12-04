@@ -1,0 +1,52 @@
+SENIOR SOFTWARE ENGINEER - PLATFORM TEAM
+Location: San Francisco, CA / Remote (US) | Type: Full-time | Level: Senior/Staff
+
+ABOUT THE ROLE
+We're looking for a Senior Software Engineer to join our Platform Engineering team. You'll build the foundational infrastructure that powers our product — from deployment pipelines to observability stacks to developer tooling. This is a high-leverage role where your work directly impacts the productivity of 50+ engineers.
+
+RESPONSIBILITIES
+• Design, build, and maintain core platform services (service mesh, config management, secrets, feature flags)
+• Own the CI/CD platform: GitHub Actions, ArgoCD, custom deployment tooling
+• Build and operate Kubernetes clusters (EKS) at scale — 200+ services, multi-region
+• Develop observability stack: Prometheus, Grafana, OpenTelemetry, distributed tracing
+• Create developer experience tools: CLI, local dev environments, scaffolding, golden paths
+• Drive reliability initiatives: SLOs, error budgets, chaos engineering, incident response
+• Mentor engineers across the org on platform best practices
+
+REQUIRED QUALIFICATIONS
+• 5+ years software engineering experience, 2+ years in platform/infrastructure/DevOps
+• Expert in Python or Go (we use both)
+• Deep Kubernetes experience (EKS/GKE/AKS) — you've operated clusters in production
+• Strong infrastructure-as-code: Terraform, Helm, Kustomize
+• AWS expertise: EC2, VPC, IAM, RDS, S3, Lambda, ECS/EKS, CloudFormation
+• CI/CD mastery: GitHub Actions, ArgoCD, or equivalent GitOps tools
+• Observability: Prometheus, Grafana, OpenTelemetry, Loki, Tempo
+• Distributed systems fundamentals: consensus, caching, retry/timeout patterns, circuit breakers
+
+PREFERRED QUALIFICATIONS
+• Service mesh experience (Istio, Linkerd, Consul Connect)
+• Event-driven architectures: Kafka, NATS, or similar
+• Database internals: PostgreSQL, etcd, Cassandra
+• Security hardening: mTLS, RBAC, policy enforcement (OPA/Gatekeeper)
+• Open source contributions to CNCF projects
+• AWS Certified Solutions Architect or CKA/CKAD
+
+TECH STACK
+Languages: Python, Go, TypeScript
+Platform: Kubernetes (EKS), AWS, Terraform, Helm
+Observability: Prometheus, Grafana, OpenTelemetry, Loki, Tempo
+CI/CD: GitHub Actions, ArgoCD
+Databases: PostgreSQL, Redis, etcd
+Messaging: Kafka, NATS
+Service Mesh: Istio
+
+BENEFITS
+• Competitive salary + equity
+• Comprehensive health/dental/vision
+• 401(k) matching
+• Unlimited PTO + 10 company holidays
+• $3,000 annual learning budget
+• Home office stipend
+• Quarterly offsites
+
+We are an equal opportunity employer. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status.

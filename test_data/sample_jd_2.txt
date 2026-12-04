@@ -1,0 +1,53 @@
+FULL STACK ENGINEER - PRODUCT TEAM
+Location: Austin, TX / Remote (US) | Type: Full-time | Level: Mid/Senior
+
+ABOUT THE ROLE
+Join our Product Engineering team building the next generation of our customer-facing platform. You'll work end-to-end on features that directly impact 100K+ users — from designing APIs to polishing UI interactions. We value pragmatic engineering, strong product sense, and collaborative problem-solving.
+
+RESPONSIBILITIES
+• Build and ship user-facing features across the full stack (React/Next.js frontend, Node.js/TypeScript backend)
+• Design REST and GraphQL APIs with attention to performance, security, and developer experience
+• Collaborate with product managers, designers, and other engineers to shape product direction
+• Write comprehensive tests (unit, integration, e2e) and maintain high code quality standards
+• Participate in code reviews, architecture discussions, and on-call rotation
+• Improve developer experience: tooling, CI/CD, local development, documentation
+• Debug production issues and optimize performance bottlenecks
+
+REQUIRED QUALIFICATIONS
+• 3+ years full-stack development experience
+• Expert in TypeScript and React (hooks, context, suspense, server components)
+• Strong Node.js backend experience (Express, NestJS, or Fastify)
+• Database design: PostgreSQL (advanced), Prisma or similar ORM
+• API design: REST best practices, GraphQL (Apollo), authentication/authorization
+• Testing: Jest, React Testing Library, Cypress/Playwright for e2e
+• CI/CD: GitHub Actions, Vercel, or similar deployment pipelines
+• Git workflow: trunk-based development, feature flags, conventional commits
+
+PREFERRED QUALIFICATIONS
+• Next.js 13+ App Router, Server Components, Server Actions
+• React Native or mobile web experience
+• Message queues: Redis Streams, BullMQ, or similar
+• Real-time features: WebSockets, Server-Sent Events, WebRTC
+• Design systems: Storybook, Tailwind CSS, Radix UI, shadcn/ui
+• Performance optimization: bundle analysis, Core Web Vitals, caching strategies
+• Accessibility (WCAG 2.1 AA) and internationalization (i18n)
+• Mentoring junior engineers and driving technical decisions
+
+TECH STACK
+Frontend: React 18, Next.js 14, TypeScript, Tailwind CSS, Radix UI, React Query, Zustand
+Backend: Node.js 20, NestJS, TypeScript, Prisma, PostgreSQL, Redis
+API: REST, GraphQL (Apollo Server), tRPC
+Testing: Jest, React Testing Library, Playwright, Supertest
+DevOps: GitHub Actions, Vercel, Docker, basic AWS (S3, CloudFront, RDS)
+Tools: GitHub, Linear, Figma, Notion, VS Code
+
+WHAT WE OFFER
+• Salary: $130K–$180K + equity
+• 100% remote-friendly (US time zones)
+• Health, dental, vision, 401(k) match
+• Flexible PTO + wellness stipend
+• $2,500 learning budget + conference attendance
+• Equipment: MacBook Pro + monitor budget
+• Team retreats 2x/year
+
+We encourage applications from underrepresented groups in tech. We're committed to building a diverse, inclusive team.

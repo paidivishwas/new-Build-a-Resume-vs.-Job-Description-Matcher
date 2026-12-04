@@ -1,0 +1,9 @@
+# Core dependencies
+streamlit==1.39.0
+pypdf==5.1.0
+pdfplumber==0.11.7
+rapidfuzz==3.14.7
+scikit-learn==1.5.2 --only-binary=scikit-learn
+
+# Optional: for LLM-enhanced questions/summary (only used if OPENAI_API_KEY is present)
+# openai==1.52.0

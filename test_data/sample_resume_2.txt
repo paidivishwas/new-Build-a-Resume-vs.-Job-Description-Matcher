@@ -1,0 +1,50 @@
+MARCUS JOHNSON
+Full Stack Developer | marcus.j@email.com | (555) 987-6543 | linkedin.com/in/marcusjohnson | github.com/marcusj
+
+SUMMARY
+Full Stack Developer with 4 years of experience building modern web applications. Strong in React ecosystem, Node.js, and cloud deployments. Quick learner, team player, and advocate for test-driven development. Looking for a role where I can grow into backend architecture.
+
+SKILLS
+Languages: JavaScript (expert), TypeScript (advanced), Python (intermediate), HTML/CSS (expert)
+Frontend: React, Next.js, Redux Toolkit, React Query, Tailwind CSS, Styled Components, Vite, Jest, React Testing Library
+Backend: Node.js, Express, NestJS, PostgreSQL, Prisma ORM, Redis, REST APIs, GraphQL (Apollo)
+Cloud & DevOps: AWS (S3, Lambda, CloudFront, RDS), Vercel, Docker, GitHub Actions, basic Terraform
+Databases: PostgreSQL, MongoDB, Redis, SQLite
+Testing: Jest, React Testing Library, Cypress, Supertest
+Tools: Git, GitHub, VS Code, Postman, Figma, Jira, Linear
+
+EXPERIENCE
+
+Senior Frontend Engineer | CloudNine Labs | Austin, TX | 2022 – Present
+• Lead frontend for a multi-tenant B2B dashboard serving 50+ enterprise clients
+• Migrated legacy React class components to hooks + TypeScript, reducing bundle size by 35%
+• Implemented design system with Storybook, adopted by 3 product teams
+• Built real-time collaboration features using WebRTC and Socket.io
+• Mentored 2 junior developers; introduced code review checklist and PR templates
+• Stack: React, Next.js, TypeScript, Tailwind, NestJS, PostgreSQL, Prisma, AWS
+
+Full Stack Developer | AgencyFive | Remote | 2020 – 2022
+• Delivered 15+ client projects (marketing sites, e-commerce, dashboards) on time and budget
+• Architected a reusable component library reducing project bootstrap time by 50%
+• Integrated headless CMS (Contentful, Sanity) with Next.js static generation
+• Set up CI/CD with GitHub Actions + Vercel preview deployments
+• Stack: React, Next.js, JavaScript, Node.js, MongoDB, Vercel, GitHub Actions
+
+Junior Developer | LocalTech Solutions | Dallas, TX | 2019 – 2020
+• Maintained and enhanced internal tools for logistics company
+• Built REST APIs with Express and PostgreSQL for inventory management
+• Wrote unit/integration tests achieving 85% coverage
+• Stack: JavaScript, Node.js, Express, PostgreSQL, React, Docker
+
+EDUCATION
+B.S. Computer Science | Texas A&M University | 2019
+Relevant coursework: Data Structures, Algorithms, Database Systems, Operating Systems, Software Engineering
+
+PROJECTS
+• TaskFlow – Personal task manager with real-time sync (React, Node.js, WebSockets, PostgreSQL) – 300+ users
+• DevMetrics – GitHub analytics dashboard for engineering leads (Next.js, TypeScript, GitHub API, Chart.js)
+• Open source contributor to React Hook Form (3 merged PRs)
+
+COMMUNITY
+• Organizer, Austin React Meetup (monthly, 200+ members)
+• Volunteer mentor, Code2College (high school students)

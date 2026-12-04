@@ -1,0 +1,50 @@
+SARAH CHEN
+Senior Software Engineer | sarah.chen@email.com | (555) 123-4567 | linkedin.com/in/sarahchen | github.com/sarahchen
+
+PROFESSIONAL SUMMARY
+Senior Software Engineer with 7+ years of experience building scalable web applications and distributed systems. Expert in Python, TypeScript, and cloud-native architectures. Proven track record of leading cross-functional teams, mentoring junior engineers, and delivering high-impact products at scale. Passionate about clean code, observability, and developer experience.
+
+TECHNICAL SKILLS
+Languages: Python (expert), TypeScript/JavaScript (expert), Go (proficient), SQL (expert), Rust (learning)
+Frontend: React, Next.js, Vue.js, Redux, Tailwind CSS, HTML5/CSS3
+Backend: FastAPI, Django, Flask, Node.js/Express, GraphQL, REST APIs, gRPC
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, ECS, CloudFormation), Docker, Kubernetes (EKS), Terraform, GitHub Actions, Prometheus/Grafana
+Databases: PostgreSQL, MySQL, Redis, MongoDB, DynamoDB, Elasticsearch
+Data & ML: Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, Airflow, dbt
+Testing: pytest, Jest, Cypress, Playwright
+Tools: Git, GitHub, GitLab, Jira, Confluence, VS Code, Linux
+
+PROFESSIONAL EXPERIENCE
+
+Staff Software Engineer | TechCorp Inc. | San Francisco, CA | 2021 – Present
+• Architected and led migration from monolithic Django app to microservices on AWS EKS, reducing deployment time from 45min to 5min and improving 99th percentile latency by 60%
+• Built a real-time analytics platform processing 50M+ events/day using Kafka, Flink, and ClickHouse, enabling product teams to make data-driven decisions
+• Designed and implemented a GraphQL federation layer unifying 12+ backend services, improving frontend developer velocity by 40%
+• Mentored 5 engineers; established code review standards, testing practices, and on-call rotation
+• Tech stack: Python, TypeScript, React, Next.js, Kubernetes, PostgreSQL, Redis, Kafka, Terraform
+
+Senior Software Engineer | DataFlow Systems | Seattle, WA | 2018 – 2021
+• Developed core APIs for a B2B SaaS platform serving 200+ enterprise customers, handling 10K+ req/s
+• Introduced contract testing (Pact) and reduced integration bugs by 70%
+• Built CI/CD pipelines with GitHub Actions, cutting release cycle from 2 weeks to 2 days
+• Implemented feature flagging system (LaunchDarkly) enabling safe progressive rollouts
+• Tech stack: Python, FastAPI, PostgreSQL, Redis, Docker, AWS, GraphQL
+
+Software Engineer | StartupXYZ | Remote | 2016 – 2018
+• Full-stack development on an EdTech platform with 50K+ active users
+• Built real-time collaboration features using WebSockets and Redis pub/sub
+• Optimized database queries reducing average API response time from 800ms to 120ms
+• Tech stack: JavaScript/TypeScript, React, Node.js, MongoDB, AWS
+
+EDUCATION
+M.S. Computer Science | University of Washington | 2016
+B.S. Computer Science | UC Berkeley | 2014
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect – Professional (2022)
+• Certified Kubernetes Administrator (CKA) (2023)
+
+PROJECTS & OPEN SOURCE
+• Contributor to FastAPI (merged 12 PRs, including performance improvements to dependency injection)
+• Built "deployctl" – CLI tool for managing multi-environment Kubernetes deployments (1.2k GitHub stars)
+• Speaker at PyCon 2023: "Building Observable Systems with OpenTelemetry"
